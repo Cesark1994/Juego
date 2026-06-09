@@ -6,6 +6,10 @@ Juego educativo interactivo sobre ciberseguridad y prevención de la trata de pe
 
 Si GitHub Pages está habilitado en este repositorio, el juego se publica desde `index.html`.
 
+## Publicación móvil
+
+La versión publicada en `index.html` está optimizada para abrir más rápido en celular.
+
 ## Contenido
 
 - Modo ciberseguridad
